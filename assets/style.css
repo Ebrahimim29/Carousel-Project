@@ -44,14 +44,14 @@ section{
    align-items: center;
    position: absolute;
    inset: -200px;
-   background-size: cover;
+   background-size: contain;
    background-position: center;
    background-repeat: no-repeat;
 }
 
 .slide-bg:before{
     content: "";
-    opacity: 0.7;
+    opacity: 0.3;
     background: #1d1d1d;
     position: absolute;
     width: 100%;
@@ -113,21 +113,13 @@ section{
     margin-bottom: 0.2rem;
 }
 
-.swiper-pagination{
+/* .swiper-pagination{
     scale: 2.5;
     bottom: 60px !important;
     left: 50%;
     transform: translateX(-50%);
     width: auto;
-}
-
-.swiper-pagination-bullet {
-  background: #f9f9f9 !important;
-}
-
-.swiper-pagination-bullet.swiper-pagination-bullet-active {
-  background: #f9f9f9 !important;
-}
+} */
 
 nav{
     position: fixed;
@@ -169,4 +161,31 @@ nav .search input{
     font-size: 30px;
     height: 70px;
     width: 100%;
+}
+
+nav .search i {
+    font-size: 32px;
+    position: absolute;
+    left: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+nav .buttons{
+    display: flex; 
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+}
+
+nav .buttons button{
+    background: transparent;
+    border: 0;
+    outline: 0;
+    color: aqua;
+}
+
+nav .buttons button i{
+    font-size: 40px;
+    cursor: pointer;
 }
